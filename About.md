@@ -13,11 +13,11 @@ To request these you can submit a JIRA ticket to the SWAT project at jira.corp.a
 
 ## Core Theming
 
-All global styles and functions are located in [script.js]() and [style.css]()
+All global styles and functions are located in [script.js](https://github.com/magento-kb/guide_theme/blob/master/script.js) and [style.css](https://github.com/magento-kb/guide_theme/blob/master/style.css)
 
 ## Business Logic
 
-All business logic is encapsulated in asset modules and imported into the [document_head.hbs template]()
+All business logic is encapsulated in asset modules and imported into the [document_head.hbs template](https://github.com/magento-kb/guide_theme/blob/master/templates/document_head.hbs)
 
 ### External Dependencies
 
@@ -30,11 +30,11 @@ All business logic is encapsulated in asset modules and imported into the [docum
 
 ### Internal Dependencies
 
-* [Adobe FEDS library]()
-** A GDPR module that allows users to select cookie setting preferences. (Located in header and footer templates)
+* [Adobe FEDS library](https://wiki.corp.adobe.com/display/adobedotcom/FEDS+-+Integration+Guide)
+> A GDPR-related module that allows users to select cookie setting preferences. Core functionality located in header and footer templates. For more information see [FEDS integration guide](https://wiki.corp.adobe.com/pages/viewpage.action?spaceKey=adobedotcom&title=FEDS+-+Integration+guide+for+Privacy+Standalone+consumers)
 * [magento.css]()
-** A stylesheet for components used in business logic
+> A stylesheet defining components used in business logic
 * [magento.js]()
-** A module housing all core business logic - entitlement management, form behavior, banner behavior, etc.
+> A module housing all core business logic - entitlement management, form behavior, banner behavior, etc.
 * [kb.js]()
-** A module housing all article redirects 
+> A module housing all article redirects 

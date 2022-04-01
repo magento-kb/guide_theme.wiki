@@ -8,7 +8,7 @@ For more information on using Github to update Zendesk Guide themes check out [t
 
 To develop theme modifications we recommend cloning this repo and [previewing the theme locally](https://support.zendesk.com/hc/en-us/articles/4408822095642-Previewing-theme-changes-locally) using the magento subdomain. You'll need an api-enabled role as well as a valid api token to use this functionality. 
 
-To request these you can submit a JIRA ticket to the SWAT project at jira.corp.adobe.com using the component "ZD."
+To request these you can submit a JIRA ticket to the SWAT project at [jira.corp.adobe.com](jira.corp.adobe.com) using the component "ZD."
 
 Once your changes have been completed, please submit a detailed PR with your changes for us to merge into the mainline. 
 
@@ -16,7 +16,7 @@ Once your changes have been completed, please submit a detailed PR with your cha
 
 Only a Guide Manager can deploy changes to the Guide Theme. If you are not an active Guide Manager in our production instance you'll need to request a deployment. 
 
-To do this please submit a JIRA ticket to the SWAT project at jira.corp.adobe.com using the component "ZD."
+To do this please submit a JIRA ticket to the SWAT project at [jira.corp.adobe.com](jira.corp.adobe.com) using the component "ZD."
 
 ## Core Theming
 

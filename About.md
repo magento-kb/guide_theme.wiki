@@ -10,6 +10,8 @@ To develop theme modifications we recommend cloning this repo and [previewing th
 
 To request these you can submit a JIRA ticket to the SWAT project at [jira.corp.adobe.com](jira.corp.adobe.com) using the component "ZD."
 
+Make sure to update the version in the [manifest.json file](https://github.com/magento-kb/guide_theme/blob/master/manifest.json). Version Logs must be updated for Zendesk to deploy theme changes. 
+
 Once your changes have been completed, please submit a detailed PR with your changes for us to merge into the mainline. 
 
 ### Deployment 

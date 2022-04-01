@@ -4,7 +4,7 @@
 
 Magento's Zendesk Guide Theme is based on the Zendesk Copenhagen theme.
 
-For more information on modifying the core Copenhagen theme by Zendesk checkout [this page](https://github.com/magento-kb/guide_theme/wiki/Copenhagen-Theme-by-Zendesk).
+For more information on modifying themes checkout [this page](https://github.com/magento-kb/guide_theme/wiki/Copenhagen-Theme-by-Zendesk).
 
 All global styles and functions are located in [script.js](https://github.com/magento-kb/guide_theme/blob/master/script.js) and [style.css](https://github.com/magento-kb/guide_theme/blob/master/style.css)
 
